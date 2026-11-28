@@ -174,10 +174,10 @@ ul.chk li:before{content:"✓";position:absolute;left:0;color:#fff;background:va
 /* Two columns: both cards share the same seven rows, so title, price, list and buttons line up even when one title wraps. */
 @supports(grid-template-rows:subgrid){@media(min-width:761px){.plans{row-gap:0}.plan{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:subgrid;grid-row:span 7}.plan .badge{justify-self:start;align-self:start}}}
 .cmp-h{margin-top:46px}
-.cmpwrap{margin-top:16px;overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:#fff}
-.cmp{width:100%;border-collapse:collapse}
+.cmpwrap{position:relative;margin-top:16px;overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:#fff}
+.cmp{width:100%;min-width:680px;border-collapse:collapse}
 .cmp th,.cmp td{padding:12px 14px;text-align:center;vertical-align:middle;border-bottom:1px solid var(--line);font-size:.93rem;line-height:1.45}
-.cmp tbody th[scope=row]{text-align:left;font-weight:600;color:var(--ink);width:44%}
+.cmp tbody th[scope=row]{text-align:left;font-weight:600;color:var(--ink);width:34%}
 .cmp thead th{background:var(--teal-d);color:#fff;font:700 1rem var(--serif);border-bottom:0}
 .cmp thead th:first-child{text-align:left;font:700 .74rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-l)}
 .cmp thead th small{display:block;margin-top:2px;font:700 .85rem var(--sans);color:var(--gold-l)}
@@ -189,7 +189,7 @@ ul.chk li:before{content:"✓";position:absolute;left:0;color:#fff;background:va
 .cmp .no{color:#a9a396;font-weight:700}
 .cmp s{color:var(--mute)}
 .cmpnote{margin:12px 2px 0;font-size:.86rem;color:var(--mute)}
-@media(max-width:560px){.cmp th,.cmp td{padding:10px 8px;font-size:.84rem}.cmp tbody th[scope=row]{width:40%}.cmp thead th{font-size:.9rem}}
+@media(max-width:560px){.cmp th,.cmp td{padding:10px 8px;font-size:.84rem}.cmp tbody th[scope=row]{width:30%}.cmp thead th{font-size:.9rem}}
 /* faq */
 details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
 summary{cursor:pointer;font-weight:700;color:var(--teal-d)}
@@ -398,7 +398,7 @@ footer h4{font:600 1.05rem var(--serif);color:#fff;margin:0 0 12px}
   <span class="eyebrow">Garment software and billing for saree shops, tailors, showrooms and factories</span>
   <h1>Your stock, your bills, your stitching orders — <em style="color:var(--gold)">one shop system.</em></h1>
   <p class="lead">Kuttu is a Windows desktop suite for the garment industry, built in a working boutique and made for wholesalers, factories, garment showrooms, saree shops, readymade stores, boutiques and tailoring shops. Track fabric, sarees and readymade stock, print GST bills, take custom stitching measurements, pay salaries, record rent and shop expenses, and see clear reports of how the shop is doing — without a single notebook.</p>
-  <div class="cta"><a class="btn" href="#pricing">Get Kuttu</a><a class="btn ghost" href="#suite">See the 11 modules</a></div>
+  <div class="cta"><a class="btn" href="#pricing">Get Kuttu</a><a class="btn ghost" href="#suite">See the 12 modules</a></div>
   <div class="trust"><span><b>Offline edition:</b> data stays on your PC</span><span><b>Online Backup edition:</b> hourly copy kept in the cloud</span><span>Windows 10 / 11</span><span>Reports &amp; analytics</span><span>English · हिन्दी · తెలుగు screens</span></div>
  </div>
  <div class="win" aria-label="Sample of the stitching order screen">
@@ -427,13 +427,13 @@ footer h4{font:600 1.05rem var(--serif);color:#fff;margin:0 0 12px}
     <span class="kitem"><b>Run your whole garment business from one screen.</b> Stock, GST bills, stitching orders and staff pay.</span>
     <span class="kitem"><b>Works offline.</b> Your records stay in files on your own PC.</span>
     <span class="kitem"><b>Speaks your language.</b> English, हिन्दी and తెలుగు on every screen.</span>
-    <span class="kitem"><b>Eleven modules, one Home screen.</b> Sales, stitching, stock, salary and reports.</span>
+    <span class="kitem"><b>Twelve modules, one Home screen.</b> Sales, stitching, stock, salary and reports.</span>
    </div>
    <div class="kgrp" aria-hidden="true">
     <span class="kitem"><b>Run your whole garment business from one screen.</b> Stock, GST bills, stitching orders and staff pay.</span>
     <span class="kitem"><b>Works offline.</b> Your records stay in files on your own PC.</span>
     <span class="kitem"><b>Speaks your language.</b> English, हिन्दी and తెలుగు on every screen.</span>
-    <span class="kitem"><b>Eleven modules, one Home screen.</b> Sales, stitching, stock, salary and reports.</span>
+    <span class="kitem"><b>Twelve modules, one Home screen.</b> Sales, stitching, stock, salary and reports.</span>
    </div>
   </div></div>
   <a class="btn gold" href="#pricing">Get Kuttu &middot; from &#8377;999</a></div>
@@ -485,8 +485,8 @@ footer h4{font:600 1.05rem var(--serif);color:#fff;margin:0 0 12px}
 
 <section id="suite"><div class="wrap">
  <span class="eyebrow">The suite</span>
- <h2>Eleven modules. One Home screen.</h2>
- <p class="lead">Every module opens from a single Home launcher, runs in its own window, and shares the same look, the same shortcuts and the same safety features. That is eleven applications, plus two report pages on Home (Consolidated Analytics and GST Summary) that read across all of them.</p>
+ <h2>Twelve modules. One Home screen.</h2>
+ <p class="lead">Every module opens from a single Home launcher, runs in its own window, and shares the same look, the same shortcuts and the same safety features. That is twelve applications, plus two report pages on Home (Consolidated Analytics and GST Summary) that read across all of them.</p>
 
  <div class="group"><h3>Inventory &amp; sales</h3>
  <div class="grid">
@@ -505,8 +505,9 @@ footer h4{font:600 1.05rem var(--serif);color:#fff;margin:0 0 12px}
   <div class="card"><span class="tag">BILLING</span><div class="code g">PB</div><h3>Print Bill</h3><p>Any-item invoice for one-offs and services — per-item GST, discount, advances, WhatsApp sharing. Barcode-matched items also reduce stock.</p></div>
  </div></div>
 
- <div class="group"><h3>Shop expenses &amp; pay</h3>
+ <div class="group"><h3>Purchases, expenses &amp; pay</h3>
  <div class="grid">
+  <div class="card"><span class="tag">PURCHASES</span><div class="code g">SP</div><h3>Suppliers &amp; Purchases</h3><p>Keep your suppliers with their GSTIN, phone and opening balance. Enter a purchase and its stock goes into Astar, Saree or Readymade inventory, with the GST paid shown as input credit. Raise purchase orders, record payments, and see each supplier's statement and what you still owe.</p></div>
   <div class="card"><span class="tag">EXPENSES</span><div class="code g">MP</div><h3>Stationery &amp; Misc Purchases</h3><p>Record everyday buys that aren't stock — stationery, tailoring supplies, packaging, running costs — by category, with payment mode and a spent-by-category total.</p></div>
   <div class="card"><span class="tag">PAY &amp; RENT</span><div class="code g">SR</div><h3>Salary &amp; Rent</h3><p>Pay staff monthly, weekly or daily with leave deducted per day, a bonus where you give one, shift hours for daily-pay staff, and a printable salary slip, and track each month's shop rent as Paid, Part paid or Due.</p></div>
  </div></div>
@@ -797,7 +798,7 @@ footer h4{font:600 1.05rem var(--serif);color:#fff;margin:0 0 12px}
 
 <section id="pricing"><div class="wrap">
  <span class="eyebrow">Pricing</span><h2>Two editions. The same whole suite.</h2>
- <p class="lead">Both editions have all eleven modules, one PC and one year. Online Backup adds an hourly copy of your data in the Kuttu cloud. <b class="offer-only">Offer prices are valid only till 31 December 2026.</b></p>
+ <p class="lead">Both editions have all twelve modules, one PC and one year. Online Backup adds an hourly copy of your data in the Kuttu cloud. <b class="offer-only">Offer prices are valid only till 31 December 2026.</b></p>
  <div class="plans">
   <article class="plan">
    <span class="badge">Offline edition</span>
@@ -806,7 +807,7 @@ footer h4{font:600 1.05rem var(--serif);color:#fff;margin:0 0 12px}
    <div class="price offer-price"><s>₹24,999</s> ₹999 <span class="off">96% off</span></div>
    <p class="until offer-only">Offer price valid only till 31 December 2026.</p>
    <ul class="chk">
-    <li>All eleven modules, one Home screen</li>
+    <li>All twelve modules, one Home screen</li>
     <li>Works fully offline, no internet needed</li>
     <li>Backup copies on your PC</li>
     <li>One PC · one year · free common updates (with bug fixes)</li>
@@ -837,45 +838,46 @@ footer h4{font:600 1.05rem var(--serif);color:#fff;margin:0 0 12px}
   </article>
  </div>
  <article class="plan" style="margin-top:20px">
-  <span class="badge">Coming soon</span>
+  <span class="badge">Available now</span>
   <h3>Kuttu Web</h3>
-  <p class="sub">Use Kuttu from a browser, on any device with internet. Billed per month.</p>
-  <p>The monthly price will be announced soon. Message us and we will tell you first, and tell you honestly whether it suits your shop.</p>
+  <p class="sub">Use Kuttu from a browser, on any device with internet. <b>₹1,500 per month</b>.</p>
+  <p>Your records are saved directly in the cloud. Message us to start: we will tell you honestly whether it suits your shop. The Kuttu Web screens are in English only.</p>
   <div class="acts">
-   <a class="btn" href="https://wa.me/917207629246?text=Hi%20Kuttu%2C%20please%20tell%20me%20when%20Kuttu%20Web%20is%20ready" target="_blank" rel="noopener">Tell me when it is ready</a>
+   <a class="btn" href="https://wa.me/917207629246?text=Hi%20Kuttu%2C%20I%27d%20like%20to%20buy%20Kuttu%20Web" target="_blank" rel="noopener">Get Kuttu Web</a>
    <a class="btn ghost" href="tel:+917207629246">Call +91 72076 29246</a></div>
  </article>
 
- <h3 class="cmp-h">Compare the two editions</h3>
+ <h3 class="cmp-h">Compare the desktop editions and Kuttu Web</h3>
  <div class="cmpwrap"><table class="cmp">
- <caption class="sr">What is included in the Desktop Offline Application and the Desktop Offline + Cloud Backup Application</caption>
- <thead><tr><th scope="col">What you get</th><th scope="col">Desktop Offline Application<small>₹999</small></th><th scope="col" class="ob">Desktop Offline + Cloud Backup Application<small>₹4,999</small></th></tr></thead>
+ <caption class="sr">What is included in the Desktop Offline Application, the Desktop Offline + Cloud Backup Application and Kuttu Web</caption>
+ <thead><tr><th scope="col">What you get</th><th scope="col">Desktop Offline Application<small>₹999</small></th><th scope="col" class="ob">Desktop Offline + Cloud Backup Application<small>₹4,999</small></th><th scope="col">Kuttu Web<small>₹1,500 per month</small></th></tr></thead>
  <tbody>
- <tr class="grp"><th colspan="3" scope="colgroup">Price and license</th></tr>
- <tr class="offer-row"><th scope="row">Offer price (valid only till 31 December 2026)</th><td>₹999</td><td>₹4,999</td></tr>
- <tr><th scope="row">Regular price</th><td><s>₹24,999</s></td><td><s>₹50,000</s></td></tr>
- <tr><th scope="row">License</th><td>One PC · one year · one key</td><td>One PC · one year · one key (application included)</td></tr>
- <tr><th scope="row">Upgrading later</th><td>Upgrade to Online Backup for ₹4,000</td><td><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td></tr>
- <tr class="grp"><th colspan="3" scope="colgroup">The Kuttu suite (the same in both)</th></tr>
- <tr><th scope="row">All eleven modules from one Home screen</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
- <tr><th scope="row">Stock, sales and GST bills</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
- <tr><th scope="row">Stitching orders with measurements and chits</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
- <tr><th scope="row">Staff attendance, piecework and salary</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
- <tr><th scope="row">Consolidated Analytics: reports and charts for the whole shop</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
- <tr><th scope="row">Up to five companies, each with its own GST number</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
- <tr><th scope="row">English, हिन्दी and తెలుగు screens</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
- <tr><th scope="row">Free common updates (with bug fixes)</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
- <tr class="grp"><th colspan="3" scope="colgroup">Your data and backups</th></tr>
- <tr><th scope="row">Data kept on your own PC, in a folder you choose</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
- <tr><th scope="row">Backup copies on your PC</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
- <tr><th scope="row">Hourly backup copy in the Kuttu cloud, while Kuttu is open</th><td><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
- <tr><th scope="row">Cloud copies kept for one week</th><td><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
- <tr><th scope="row">Back up now and Restore from backup</th><td><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
- <tr><th scope="row">If your PC is lost or damaged</th><td>Restore from your own pen-drive or external-drive copy</td><td>Restore from the cloud copy (or your own copy)</td></tr>
- <tr><th scope="row">Internet</th><td>Not needed</td><td>Only for the hourly cloud backup</td></tr>
+ <tr class="grp"><th colspan="4" scope="colgroup">Price and license</th></tr>
+ <tr class="offer-row"><th scope="row">Offer price (valid only till 31 December 2026)</th><td>₹999</td><td>₹4,999</td><td class="web keep"><span class="no" aria-hidden="true">—</span><span class="sr">No offer price</span></td></tr>
+ <tr><th scope="row">Regular price</th><td><s>₹24,999</s></td><td><s>₹50,000</s></td><td class="web"><b>₹1,500 per month</b></td></tr>
+ <tr><th scope="row">License</th><td>One PC · one year · one key</td><td>One PC · one year · one key (application included)</td><td class="web">Monthly plan · used from a browser</td></tr>
+ <tr><th scope="row">Upgrading later</th><td>Upgrade to Online Backup for ₹4,000</td><td><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td><td class="web"><span class="no" aria-hidden="true">—</span><span class="sr">Does not apply</span></td></tr>
+ <tr class="grp"><th colspan="4" scope="colgroup">The Kuttu suite (the same in both desktop editions)</th></tr>
+ <tr><th scope="row">All twelve modules from one Home screen</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td class="web"><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
+ <tr><th scope="row">Stock, sales and GST bills</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td class="web"><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
+ <tr><th scope="row">Suppliers, purchases and the payments you owe</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td class="web"><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
+ <tr><th scope="row">Stitching orders with measurements and chits</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td class="web"><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
+ <tr><th scope="row">Staff attendance, piecework and salary</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td class="web"><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
+ <tr><th scope="row">Consolidated Analytics: reports and charts for the whole shop</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td class="web"><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
+ <tr><th scope="row">Up to five companies, each with its own GST number</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td class="web"><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td></tr>
+ <tr><th scope="row">English, हिन्दी and తెలుగు screens</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td class="web">English only</td></tr>
+ <tr><th scope="row">Free common updates (with bug fixes)</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td class="web">Updated online by Kuttu</td></tr>
+ <tr class="grp"><th colspan="4" scope="colgroup">Your data and backups</th></tr>
+ <tr><th scope="row">Data kept on your own PC, in a folder you choose</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td class="web">No: saved directly in the cloud</td></tr>
+ <tr><th scope="row">Backup copies on your PC</th><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td class="web">Backup files you download</td></tr>
+ <tr><th scope="row">Hourly backup copy in the Kuttu cloud, while Kuttu is open</th><td><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td class="web"><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td></tr>
+ <tr><th scope="row">Cloud copies kept for one week</th><td><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td class="web"><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td></tr>
+ <tr><th scope="row">Back up now and Restore from backup</th><td><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td><td><span class="yes" aria-hidden="true">✓</span><span class="sr">Included</span></td><td class="web">Download and restore, application by application</td></tr>
+ <tr><th scope="row">If your PC is lost or damaged</th><td>Restore from your own pen-drive or external-drive copy</td><td>Restore from the cloud copy (or your own copy)</td><td class="web">Records stay in the cloud database; sign in from another device</td></tr>
+ <tr><th scope="row">Internet</th><td>Not needed</td><td>Only for the hourly cloud backup</td><td class="web">Needed to use it</td></tr>
  </tbody>
  </table></div>
- <p class="cmpnote">Prices are for one PC for one year<span class="offer-only"> and are valid only till 31 December 2026</span>. Licensed for <b>one PC for one year</b>, activated with a key tied to that PC. <a href="#faq">Details</a></p>
+ <p class="cmpnote">Desktop prices are for one PC for one year<span class="offer-only"> and are valid only till 31 December 2026</span>. Licensed for <b>one PC for one year</b>, activated with a key tied to that PC. Kuttu Web is a separate monthly plan. <a href="#faq">Details</a></p>
 
  <div class="two">
   <div class="role"><h3>How to buy</h3>
@@ -899,9 +901,9 @@ footer h4{font:600 1.05rem var(--serif);color:#fff;margin:0 0 12px}
 <section id="faq" class="alt"><div class="wrap" style="max-width:820px">
  <span class="eyebrow">FAQ</span><h2 style="margin-bottom:28px">Questions shop owners ask</h2>
  <details><summary>Is Kuttu only for boutiques?</summary><p>No. Kuttu is for the whole garment industry: wholesalers, factories, garment showrooms, saree shops, readymade stores, boutiques and tailoring units. It covers stock, GST bills, stitching orders, who cut and stitched what, attendance, salary and reports. It does not yet do challans, e-way bills or production planning, so if you need those, ask us before you buy.</p></details>
- <details><summary>Where is my data stored? Is it safe?</summary><p>On your own PC, in local files — in a folder <b>you choose</b>, on any drive. The first time you open Kuttu it asks where to keep your data, and you can change it later in System Settings, which also shows where your data, backups and logs are. With the Offline edition nothing is uploaded; the Online Backup edition also sends a backup copy to the Kuttu cloud every hour while Kuttu is open, and once more as it closes. Saves are atomic, and backups are kept automatically. If you use Kuttu Web (beta), that shop's records are kept in a cloud database in Singapore instead of on your PC.</p></details>
+ <details><summary>Where is my data stored? Is it safe?</summary><p>On your own PC, in local files — in a folder <b>you choose</b>, on any drive. The first time you open Kuttu it asks where to keep your data, and you can change it later in System Settings, which also shows where your data, backups and logs are. With the Offline edition nothing is uploaded; the Online Backup edition also sends a backup copy to the Kuttu cloud every hour while Kuttu is open, and once more as it closes. Saves are atomic, and backups are kept automatically. If you use Kuttu Web, that shop's records are kept in a cloud database in Singapore instead of on your PC.</p></details>
  <details><summary>Do I need internet?</summary><p>No. Kuttu works fully offline: billing, stock, stitching orders and staff records need no internet. Internet is used only if you choose to share a bill through WhatsApp and, in the Online Backup edition, to send the hourly backup copy.</p></details>
- <details><summary>Is there a web version?</summary><p>Yes. <b>Kuttu Web</b> is available in beta. You use Kuttu from a browser, and your shop records are kept in a cloud database (in Singapore) that we host for you, so you can open them from any device with internet. The Windows suite is still the main product and works fully offline. Because the web version is new, tell us about anything that looks wrong, and <a href="https://wa.me/917207629246?text=Hi%20Kuttu%2C%20I%27d%20like%20to%20try%20Kuttu%20Web" target="_blank" rel="noopener">message us on WhatsApp</a> if you want to try it for your shop.</p></details>
+ <details><summary>Is there a web version?</summary><p>Yes. <b>Kuttu Web</b> is available now at ₹1,500 per month. You use Kuttu from a browser, and your shop records are kept in a cloud database (in Singapore) that we host for you, so you can open them from any device with internet. The Windows suite is still the main product and works fully offline. Its screens are in English only, and some things in the Windows suite are not in it yet. Because the web version is newer than the Windows suite, tell us about anything that looks wrong, and <a href="https://wa.me/917207629246?text=Hi%20Kuttu%2C%20I%27d%20like%20to%20buy%20Kuttu%20Web" target="_blank" rel="noopener">message us on WhatsApp</a> if you want it for your shop.</p></details>
  <details><summary>Can I use it for only sarees, or only stitching?</summary><p>Yes. Each module opens on its own from Home, so use only the ones your shop needs.</p></details>
  <details><summary>Can I bill under more than one GST number?</summary><p>Yes. In Shop Settings you can add up to five companies, each with its own GSTIN, address, phone and bill numbers. Each stock item belongs to one company, so scanning its barcode bills it under the right GST number. If one basket holds items from two companies, Kuttu prints one invoice for each. A company with no GSTIN charges no GST. Stitching orders go under the company you choose as the default. The GST Summary can show one company or all of them. A shop with one company sees no change.</p></details>
  <details><summary>How many PCs does one license cover?</summary><p>One license covers one PC. If you want to run Kuttu on another computer, that needs its own license.</p></details>
@@ -931,13 +933,13 @@ footer h4{font:600 1.05rem var(--serif);color:#fff;margin:0 0 12px}
     <span class="kitem"><b>Run your whole garment business from one screen.</b> Stock, GST bills, stitching orders and staff pay.</span>
     <span class="kitem"><b>Works offline.</b> Your records stay in files on your own PC.</span>
     <span class="kitem"><b>Speaks your language.</b> English, हिन्दी and తెలుగు on every screen.</span>
-    <span class="kitem"><b>Eleven modules, one Home screen.</b> Sales, stitching, stock, salary and reports.</span>
+    <span class="kitem"><b>Twelve modules, one Home screen.</b> Sales, stitching, stock, salary and reports.</span>
    </div>
    <div class="kgrp" aria-hidden="true">
     <span class="kitem"><b>Run your whole garment business from one screen.</b> Stock, GST bills, stitching orders and staff pay.</span>
     <span class="kitem"><b>Works offline.</b> Your records stay in files on your own PC.</span>
     <span class="kitem"><b>Speaks your language.</b> English, हिन्दी and తెలుగు on every screen.</span>
-    <span class="kitem"><b>Eleven modules, one Home screen.</b> Sales, stitching, stock, salary and reports.</span>
+    <span class="kitem"><b>Twelve modules, one Home screen.</b> Sales, stitching, stock, salary and reports.</span>
    </div>
   </div></div>
   <a class="btn gold" href="#pricing">Get Kuttu &middot; from &#8377;999</a></div>
@@ -1034,7 +1036,7 @@ footer h4{font:600 1.05rem var(--serif);color:#fff;margin:0 0 12px}
   <li><b>Why:</b> to create your account, let you buy Kuttu, send your download and license key, and give you support. Nothing else.</li>
   <li><b>Who else sees it:</b> the sign-in service that stores accounts (Google Firebase), the payment provider that takes your payment, the email service that delivers your download link and, with the Online Backup edition only, the cloud storage service that holds your backup copies (Supabase). We do not see your card or UPI details, and we do not sell or rent your details to anyone.</li>
   <li><b>If you apply for a job:</b> we collect your name, email, mobile number, the role, any message you write and the resume you upload. Only our hiring team can open them. We use them only to consider you for a role, and you can ask us to delete them at any time.</li>
-  <li><b>Your shop data is yours, not ours:</b> Kuttu runs on your own PC. With the Offline edition your stock, bills, customers and staff records stay on that PC and are never sent to us. With the Online Backup edition, Kuttu also sends a backup copy of those records to our private cloud storage every hour while Kuttu is open, and once more as Kuttu closes. We keep the copies for one week (and always the newest ten) and use them only so you can restore your records. To have your cloud copies deleted, message us on WhatsApp. If you use Kuttu Web (beta), your records are kept in a cloud database in Singapore that we host for you, instead of on your PC; they are still yours, we do not sell them, and we use them only to run the service and help you.</li>
+  <li><b>Your shop data is yours, not ours:</b> Kuttu runs on your own PC. With the Offline edition your stock, bills, customers and staff records stay on that PC and are never sent to us. With the Online Backup edition, Kuttu also sends a backup copy of those records to our private cloud storage every hour while Kuttu is open, and once more as Kuttu closes. We keep the copies for one week (and always the newest ten) and use them only so you can restore your records. To have your cloud copies deleted, message us on WhatsApp. If you use Kuttu Web, your records are kept in a cloud database in Singapore that we host for you, instead of on your PC; they are still yours, we do not sell them, and we use them only to run the service and help you.</li>
   <li><b>Your choices:</b> you can ask us to correct or delete your account details at any time — message us on WhatsApp at <a href="https://wa.me/917207629246?text=Hi%20Kuttu%2C%20please%20delete%20my%20account%20details" target="_blank" rel="noopener">+91 72076 29246</a>. We keep purchase and license records as long as needed for support and tax records.</li>
  </ul>
  <p style="margin:18px 0 0;color:var(--mute);font-size:.85rem">Last updated 22 November 2026.</p>
@@ -1236,7 +1238,7 @@ window.KUTTU_ADS_CONTACT = "AW-18539763271/SrxICJnmgrkdEMesuYhF";
     document.querySelectorAll('.offer-price').forEach(function (e) { e.textContent = 'Message us for the current price'; });
     document.querySelectorAll('.offer-row').forEach(function (r) {
       r.querySelector('th').textContent = 'Price';
-      r.querySelectorAll('td').forEach(function (d) { d.textContent = 'Message us'; });
+      r.querySelectorAll('td:not(.keep)').forEach(function (d) { d.textContent = 'Message us'; });
     });
   });
 })();
